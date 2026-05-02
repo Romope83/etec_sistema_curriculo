@@ -96,24 +96,48 @@
             </form>
         </section>
 
-        <!-- NOVA SEÇÃO: Outras Formações (Atividade) -->
+		<!-- NOVA SEÇÃO: Outras Formações (Atividade conforme enunciado) -->
         <section id="outrasFormacoes" class="w3-content">
             <h2 class="w3-text-cyan">Outras Formações</h2>
             <form action="" method="post" class="w3-row w3-light-grey w3-text-blue w3-margin">
                 <div class="w3-row-padding">
-                    <div class="w3-half"><label>Data Inicial</label><input class="w3-input w3-border w3-round-large" name="txtInicioOF" type="date"></div>
-                    <div class="w3-half"><label>Data Final</label><input class="w3-input w3-border w3-round-large" name="txtFimOF" type="date"></div>
+                    <div class="w3-half">
+                        <label>Data Inicial</label>
+                        <input class="w3-input w3-border w3-round-large" name="txtInicioOF" type="date">
+                    </div>
+                    <div class="w3-half">
+                        <label>Data Final</label>
+                        <input class="w3-input w3-border w3-round-large" name="txtFimOF" type="date">
+                    </div>
                 </div>
-                <div class="w3-padding-16">
-                    <input class="w3-input w3-border w3-round-large" name="txtDescOF" type="text" placeholder="Ex: Curso de Inglês - Inglês City">
+                <div class="w3-row w3-section">
+                    <div class="w3-col" style="width:7%;">
+                        <i class="w3-xxlarge fa fa-align-justify"></i>
+                    </div>
+                    <div class="w3-rest">
+                        <!-- O enunciado pede txtDescEP para a descrição nesta seção -->
+                        <input class="w3-input w3-border w3-round-large" name="txtDescEP" type="text" 
+                               placeholder="Ex: Curso de Inglês - Inglês City">
+                    </div>
                 </div>
                 <div class="w3-center">
-                    <button name="btnAddOF" class="w3-button w3-blue w3-round-large"><i class="fa fa-user-plus"></i></button>
+                    <button name="btnAddOF" class="w3-button w3-blue w3-round-large">
+                        <i class="fa fa-user-plus w3-xxlarge"></i>
+                    </button>
                 </div>
             </form>
-            <table class="w3-table-all w3-centered w3-margin-top">
-                <thead><tr class="w3-blue"><th>Início</th><th>Fim</th><th>Descrição</th><th>Apagar</th></tr></thead>
-            </table>
+            <div class="w3-container">
+                <table class="w3-table-all w3-centered w3-margin-top">
+                    <thead>
+                        <tr class="w3-blue">
+                            <th>Início</th>
+                            <th>Fim</th>
+                            <th>Descrição</th>
+                            <th>Apagar</th>
+                        </tr>
+                    </thead>
+                </table>
+            </div>
         </section>
     </div>
 </body>
